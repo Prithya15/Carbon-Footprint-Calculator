@@ -1,0 +1,7 @@
+Time,Driving (km),Electricity (kWh),Flights (hours),Carbon Footprint,Status
+2024-08-26,20.0,30.0,0.0,31.8,In Control
+2024-08-26,30.0,34.0,3.0,307.58,Midway
+2024-08-26,50.0,60.0,10.0,965.7,Not in Control
+2024-10-10,20.0,30.0,0.0,31.8,In Control
+2024-12-03,345.0,89.0,3.0,424.33000000000004,Midway
+2024-12-04,456.0,34.0,0.0,127.03999999999999,In Control
